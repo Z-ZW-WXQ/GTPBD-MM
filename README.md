@@ -2,7 +2,7 @@
 [![AAAI 2027](https://img.shields.io/badge/AAAI-2027%20Main%20Track-0a3d91?style=for-the-badge&logo=github&logoColor=white)](https://aaai.org/aaai-27/)
 
 > ## 🎉 News
-> **Our paper "GTPBD-MM: A Global Terraced Parcel and Boundary Dataset with Multi-Modality" has been accepted to the **AAAI 2027 Technical Main Track**!**  (Acceptance rate: 13.2%, 5,545 / 42,024) [1](@ref)
+> **Our paper "GTPBD-MM: A Global Terraced Parcel and Boundary Dataset with Multi-Modality" has been accepted to the **AAAI 2027 Technical Main Track**!**  (Acceptance rate: 13.2%, 5,545 / 42,024) 
 
 This repository is the official code and resource repository for the paper **"GTPBD-MM: A Global Terraced Parcel and Boundary Dataset with Multi-Modality"**. We introduce the first **multimodal benchmark** for **complex terraced parcel extraction**, aiming to jointly model visual appearance, textual semantics, and terrain geometry to address two core challenges in terraced parcel delineation: **semantic confusion** and **boundary ambiguity**.
 
