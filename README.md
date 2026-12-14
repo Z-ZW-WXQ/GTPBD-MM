@@ -8,13 +8,6 @@ This repository is the official code and resource repository for the paper **"GT
 
 ## 📁 Resources
 
-### 1. Supplementary Materials
-
-- The detailed supplementary materials for the paper are available in this repository under the file name: `supplementary materials(GTPBD-MM).pdf`.
-- This document includes additional dataset samples, comparative visualizations with existing datasets, model details, complete definitions of evaluation metrics, and more extensive experimental results and qualitative visualizations.
-
-### 2. GTPBD-MM Dataset
-
 - The GTPBD-MM dataset is publicly available.
 - It can be accessed and downloaded via the Hugging Face Datasets platform: [https://huggingface.co/datasets/wxqzzw/GTPBD-MM](https://huggingface.co/datasets/wxqzzw/GTPBD-MM)
 - We strongly recommend visiting the official dataset page for the latest access instructions and terms of use.
